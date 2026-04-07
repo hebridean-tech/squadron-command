@@ -1,0 +1,8 @@
+{
+  "guid": "c9d8c1fb-736d-474f-b304-120176b6ee26",
+  "name": "BGS Objectives",
+  "version": "0.1.0",
+  "author": "Zoe von Hebrid",
+  "description": "Imports BGS objectives and target systems from a configurable Google Sheet into COVAS:NEXT.",
+  "entrypoint": "BgsObjectives.py"
+}

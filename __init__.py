@@ -1,0 +1,1 @@
+# BGS Objectives plugin package
